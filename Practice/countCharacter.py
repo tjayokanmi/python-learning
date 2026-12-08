@@ -1,4 +1,5 @@
-message = "for the lord is good and his mercy endure forever"
+
+message = input("Enter Your Text: ")
 count = {}
 
 for character in message.upper():
