@@ -16,7 +16,9 @@
 # file.close()
 
 with open("names.txt", "r") as file:
-    lines = file.readlines()
+    for line in file:
+        print("hello,", line.rstrip())
+#   lines = file.readlines()
 
-for line in lines:
-    print("Hello,", line)
+# for line in lines:
+#     print("Hello,", line)
